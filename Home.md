@@ -2,8 +2,8 @@ Hello and welcome to the 2019-2020 ACM Website. Here, we'll be developing CSULA'
 
 To begin, please check out the pages to the right. Below is a brief explanation of what each page is about. If you're a new developer, I _require_ you read everything:
 
-**Developer Setup** The required technologies you will need to run the project and continue development.
-**Development Procedures** A step-by-step process of how to make code changes onto existing code.
-**Development Team** Meet the development team!
-**Meeting Notes** Self explanatory, organized section of meeting notes. Both discord/irl meetings.
-**Project Goals & Requirements** General project idea and upcoming requirements with due dates.
+**Developer Setup** The required technologies you will need to run the project and continue development.<br>
+**Development Procedures** A step-by-step process of how to make code changes onto existing code.<br>
+**Development Team** Meet the development team!<br>
+**Meeting Notes** Self explanatory, organized section of meeting notes. Both discord/irl meetings.<br>
+**Project Goals & Requirements** General project idea and upcoming requirements with due dates.<br>
