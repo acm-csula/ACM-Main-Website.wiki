@@ -1,4 +1,4 @@
-# Set up instructions
+## Set up instructions
 
 * Download Node.js from the official website.
 ### On your command line terminal, run:
