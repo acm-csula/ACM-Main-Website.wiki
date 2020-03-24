@@ -1,3 +1,7 @@
+## How do I clone this repository?
+On GitHub, click on "Clone or Download". Copy the URL. <br>
+On Git, run: <br>
+### `git clone [url you just copied]` <br>
 ## Gitflow & Running the project
 * [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) (What is gitflow) <br>
 * Create new branch to upload code, someone will review then push to develop/master <br>
