@@ -26,7 +26,7 @@ On Git, run: <br>
 ### To update branch from GitHub: <br>
 * `git pull` <br>
 
-### Note: Please resize photos (NOT flyers) if they are too large (over 1 MB). Using too much storage space costs money.
+### Note: Please resize photos (NOT flyers) if they are too large (over 1 MB). Using too much storage space will cost money for website deployment.
 ## How do I run the project after cloning?
 Using the command line (not Git), go to the project directory and run:
 * `npm clean-install`
