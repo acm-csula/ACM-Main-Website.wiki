@@ -8,7 +8,8 @@
 ![contact us](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Spring%202020/contact%20us%20page.png)
 ![membership](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Spring%202020/membership%20page.png)
 
-
-
 ## Fall 2019
-INSERT IMAGES BELOW
+![home](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202019/home%20page.png)
+![calendar](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202019/calendar%20page.png)
+![projects-programs](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202019/projects-programs%20page.png)
+![membership](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202019/membership%20page.png)
