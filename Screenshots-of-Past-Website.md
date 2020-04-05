@@ -5,6 +5,7 @@
 ![projects page](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Spring%202020/projects%20page.png)
 ![programs page](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Spring%202020/programs%20page.png)
 ![professional workshops](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Spring%202020/professional%20workshops%20page.png)
+![calendar](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Spring%202020/calendar%20page.png)
 ![contact us](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Spring%202020/contact%20us%20page.png)
 ![membership](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Spring%202020/membership%20page.png)
 
