@@ -18,7 +18,7 @@ On Git, run: <br>
 * `git status`
 * `git add *`
 * `git commit -m “ACMW-00XX: what I did”`
-* `git push origin MyCurrentBranchName`
+* `git push origin ACMW-00XX`
 ### On GitHub: <br>
 * Change to DEVELOP branch
 * Open a pull request
