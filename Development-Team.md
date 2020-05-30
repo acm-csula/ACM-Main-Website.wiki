@@ -1,7 +1,12 @@
-## Current Development Team (2019-2020)
+## Current Development Team (2020-2021)
+* David Tang (Web Committee)
+* Anthony Viramontes (Web Officer)
+* Ralph Belleca (Web Committee)
+* Srivats Venkataraman (Web Committee)
+
+## Development Team (2019-2020)
 * David Tang (Web Committee)
 * George Chan (Web Committee)
-* Anthony Viramontes (Web Officer)
 * Ralph Belleca (Web Committee)
 * Deric Kwok (Support)
 
