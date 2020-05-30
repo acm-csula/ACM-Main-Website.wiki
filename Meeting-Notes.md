@@ -1,2 +1,2 @@
-* Development team should check the Web Committee agenda shared in the Google documents. 
+* Development team should check files in Microsoft Teams. 
 * Feel free to take your own notes during meetings.
