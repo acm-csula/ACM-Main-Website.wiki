@@ -1,3 +1,8 @@
+## Things to keep in mind
+* Create a mock up (you can sketch it out if you prefer or take a screenshot) of your assigned web page.
+* Share the mock up with the team to receive feedback and approval.
+* Web Committee members should share their progress (screenshot or share screen) weekly in a message. The Webmaster will ask about progress to see how everybody is doing. 
+
 ## How do I clone this repository?
 On GitHub: 
 * Click on "Clone or Download" 
