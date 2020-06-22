@@ -1,3 +1,9 @@
+# Directions
+1. To add to this page, take a screenshot of each web page on the website: [Firefox Screenshots](https://support.mozilla.org/en-US/kb/firefox-screenshots). 
+2. Upload the screenshot online (either as a file in your GitHub repository or any other website). 
+3. For each screenshot, link its image URL to this page.
+
+
 ## Spring 2020
 ![home](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Spring%202020/home%20page.jpg)
 ![about us](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Spring%202020/about%20us%20page.jpg)
