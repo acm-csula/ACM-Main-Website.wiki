@@ -33,7 +33,7 @@ On Git, run: <br>
 
 ### If your branch is not up to date with develop:
 * `git merge <branch name>` <br> 
-* Note: <branch name> is the name of the branch that will be merged into the receiving branch
+* Note: Branch name is the name of the branch that will be merged into the receiving branch
 * Example: If my branch is ACMW-0050, I would check it out and do: `git merge develop`.
 
 ## How do I run the project after cloning?
