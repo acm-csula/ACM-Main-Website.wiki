@@ -1,5 +1,5 @@
 ## Current Development Team (2020-2021)
-* David Tang (Web Committee)
+* David Tang (Webmaster)
 * Anthony Viramontes (Web Officer)
 * Ralph Belleca (Web Committee)
 * Srivats Venkataraman (Web Committee)
