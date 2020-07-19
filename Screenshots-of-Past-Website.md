@@ -27,6 +27,9 @@
 
 ## Fall 2019
 ![home](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202019/home%20page.png)
+### First version of events page
+![events page](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202019/events%20page.png)
+### Second version of events page with calendar
 ![calendar](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202019/calendar%20page.png)
 ![projects-programs](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202019/projects-programs%20page.png)
 ![membership](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202019/membership%20page.png)
