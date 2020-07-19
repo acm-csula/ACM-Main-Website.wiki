@@ -3,6 +3,16 @@
 2. Upload the screenshot online (either as a file in your GitHub repository or any other website). 
 3. For each screenshot, link its image URL to this page.
 
+## Fall 2020
+![home](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202020/home%20page.jpg)
+![about us](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202020/about%20us%20page.png)
+![board](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202020/board%20page.png)
+![projects](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202020/projects%20page.png)
+![programs](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202020/programs%20page.png)
+![professional](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202020/professional%20workshops%20page.jpg)
+![calendar](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202020/calendar%20page.png)
+![contact us](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202020/contact%20us%20page.png)
+![membership](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202020/membership%20page.png)
 
 ## Spring 2020
 ![home](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Spring%202020/home%20page.jpg)
