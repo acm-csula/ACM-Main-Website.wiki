@@ -5,8 +5,9 @@
 1. `npm run build`
 2. It is good practice to update the CLI: `npm install -g firebase-tools`
 3. `firebase login`
-4. No need to do `firebase init`. The purpose of `firebase init` is to create firebase.json and .firebaserc, which we already have.
-5. `firebase deploy`
-6. `firebase logout`
+4. `firebase projects:list`
+5. No need to do `firebase init`. The purpose of `firebase init` is to create firebase.json and .firebaserc, which we already have.
+6. `firebase deploy`
+7. `firebase logout`
 
 Note: In firebase.json, it must have "public":"build". Otherwise, the deployed website will show a blank page.
