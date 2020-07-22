@@ -11,4 +11,5 @@
 6. `firebase deploy`
 7. `firebase logout`
 
-Note: In firebase.json, it must have "public":"build". Otherwise, the deployed website will show a blank page.
+* Note: In firebase.json, it must have "public":"build". Otherwise, the deployed website will show a blank page. 
+* Always do `npm run build` before deploying again.
