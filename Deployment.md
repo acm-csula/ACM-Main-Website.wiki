@@ -7,6 +7,7 @@
 3. `firebase login`
 4. `firebase projects:list`
 5. No need to do `firebase init`. The purpose of `firebase init` is to create firebase.json and .firebaserc, which we already have.
+5. Strongly recommend: `firebase serve` to test locally on Firebase before deploying.
 6. `firebase deploy`
 7. `firebase logout`
 
