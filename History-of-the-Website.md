@@ -2,6 +2,7 @@
 1. To add to this page, take a screenshot of each web page on the website: [Firefox Screenshots](https://support.mozilla.org/en-US/kb/firefox-screenshots). 
 2. Upload the screenshot online (either as a file in your GitHub repository or any other website). 
 3. For each screenshot, link its image URL to this page.
+* **Make a branch for each finished version of the website.** Example: Fall 2020 website will have a branch called Fall2020. This will provide a record of our work, for future reference.
 
 ## Fall 2020
 ![home](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202020/home%20page.jpg)
