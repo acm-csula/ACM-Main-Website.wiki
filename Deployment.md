@@ -8,7 +8,7 @@
 4. `firebase projects:list`
 5. No need to do `firebase init`. The purpose of `firebase init` is to create firebase.json and .firebaserc, which we already have.
 5. Strongly recommend: `firebase serve` to test locally on Firebase before deploying. Refresh or change pages if you don't see your new changes.
-6. `firebase deploy`
+6. `firebase deploy` or `firebase deploy -m "Type your comment"`
 7. `firebase logout`
 
 * Note: In firebase.json, it must have "public":"build". Otherwise, the deployed website will show a blank page. 
