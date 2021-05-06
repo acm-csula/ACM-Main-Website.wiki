@@ -1,8 +1,12 @@
+## From 2021 onward, check board page on website for the latest development team.
+
 ## Development Team (2020-2021)
 * David Tang (Webmaster)
 * Anthony Viramontes (Web Officer)
 * Ralph Belleca (Web Committee)
 * Srivats Venkataraman (Web Committee)
+* Kenny Luong (Web Committee)
+* Patrick Sangalang (Web Committee)
 
 ## Development Team (2019-2020)
 * David Tang (Web Committee)
