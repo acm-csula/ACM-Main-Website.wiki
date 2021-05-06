@@ -8,12 +8,15 @@
 ![home](https://github.com/moses1252/ACM-Website-Screenshots/blob/main/Spring%202021/home%20page.png)
 ![home](https://github.com/moses1252/ACM-Website-Screenshots/blob/main/Spring%202021/about%20us%20page.png)
 ![home](https://github.com/moses1252/ACM-Website-Screenshots/blob/main/Spring%202021/board%20page.png)
+![home](https://github.com/moses1252/ACM-Website-Screenshots/blob/main/Spring%202021/projects%20page.png)
+![home](https://github.com/moses1252/ACM-Website-Screenshots/blob/main/Spring%202021/program%20page.png)
+![home](https://github.com/moses1252/ACM-Website-Screenshots/blob/main/Spring%202021/professional%20workshops%20page.png)
 ![home](https://github.com/moses1252/ACM-Website-Screenshots/blob/main/Spring%202021/calendar%20page.png)
 ![home](https://github.com/moses1252/ACM-Website-Screenshots/blob/main/Spring%202021/contact%20us%20page.png)
 ![home](https://github.com/moses1252/ACM-Website-Screenshots/blob/main/Spring%202021/membership%20page.png)
-![home](https://github.com/moses1252/ACM-Website-Screenshots/blob/main/Spring%202021/professional%20workshops%20page.png)
-![home](https://github.com/moses1252/ACM-Website-Screenshots/blob/main/Spring%202021/program%20page.png)
-![home](https://github.com/moses1252/ACM-Website-Screenshots/blob/main/Spring%202021/projects%20page.png)
+
+
+
 
 ## Fall 2020
 ![home](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202020/home%20page.jpg)
