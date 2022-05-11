@@ -15,9 +15,6 @@
 ![home](https://github.com/moses1252/ACM-Website-Screenshots/blob/main/Spring%202021/contact%20us%20page.png)
 ![home](https://github.com/moses1252/ACM-Website-Screenshots/blob/main/Spring%202021/membership%20page.png)
 
-
-
-
 ## Fall 2020
 ![home](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202020/home%20page.jpg)
 ![about us](https://github.com/dtang9/ACM-Website-Screenshots/blob/master/Fall%202020/about%20us%20page.png)
