@@ -6,6 +6,13 @@
 
 ## Spring 2022
 ![home](https://github.com/ptrix24/ACM-Website-Screenshots/blob/main/Spring2022/home%20page.png)
+![home](https://github.com/ptrix24/ACM-Website-Screenshots/blob/main/Spring2022/about%20us%20page.png)
+![home](https://github.com/ptrix24/ACM-Website-Screenshots/blob/main/Spring2022/board%20page.png)
+![home](https://github.com/ptrix24/ACM-Website-Screenshots/blob/main/Spring2022/project%20workshops.png)
+![home](https://github.com/ptrix24/ACM-Website-Screenshots/blob/main/Spring2022/mentorship%20page.png)
+![home](https://github.com/ptrix24/ACM-Website-Screenshots/blob/main/Spring2022/events%20page.png)
+![home](https://github.com/ptrix24/ACM-Website-Screenshots/blob/main/Spring2022/calendar%20page.png)
+![home](https://github.com/ptrix24/ACM-Website-Screenshots/blob/main/Spring2022/membership%20page.png)
 
 ## Spring 2021
 ![home](https://github.com/moses1252/ACM-Website-Screenshots/blob/main/Spring%202021/home%20page.png)
